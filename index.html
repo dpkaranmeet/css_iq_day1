@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./index.css">
+    <style>
+        .internal{
+            background-color: yellow;
+            width: 100px;
+            height: 100px;
+        }
+    </style>
+</head>
+<body>
+    <h2>Q1.difference between flex row and column ?</h2>
+    <h2>ans.flex direction property's value row aligns the elements of a container element in a row which is by default and flex direction property's value column aligns the elements of a container element in a column</h2>
+
+    <h2>in a row</h2>
+    <div class="c1">
+        <div class="a1"></div>
+        <div class="a2"></div>
+        <div class="a3"></div>
+    </div>
+
+        <h2>in a column</h2>
+    <div class="c2">
+        <div class="a1"></div>
+        <div class="a2"></div>
+        <div class="a3"></div>
+    </div>
+    
+    <h2>q2.explain inline,internal and external stylesheet ?</h2>
+    <h2>ans.inline css: we use inline css with the help of the style attribute in an element .inline css is applied on particularly single element. <br> inline css</h2>
+
+<div style="background-color: yellowgreen;
+width: 100px;
+height: 100px;">inline css</div>
+
+<h2>internal css : internal css is used in the head tag with the help of style tag.internal css is used when we want to common style to multiple elements </h2>
+<div class="internal">internal css</div>
+<br><div class="internal">internal css</div>
+
+<h2>external css: it is almost same as internal css used for common styling to multiple elements but one difference is there that internal stylesheet is applied on a single html document but the external stylesheet can be applied on multiple html documents with the help of link tag which is used in the head tag</h2>
+
+<div class="a3">external css</div>
+<br><div class="a3">external css</div>
+
+<h2>q3.justify content allows you to do what ?</h2>
+
+<h2>justify content aligns the elements of a container horizontally into different different forms.it has 6 values :start,end,center,space around,space evenly,space between.to use justify content,we have to use display property before it whose value we would put flex.</h2>
+
+<h2>start which is by default</h2>
+<div class="c3">
+        <div class="a1"></div>
+        <div class="a2"></div>
+        <div class="a3"></div>
+    </div>
+
+    <h2>end</h2>
+<div class="c4">
+        <div class="a1"></div>
+        <div class="a2"></div>
+        <div class="a3"></div>
+    </div>
+
+    <h2>center</h2>
+    <div class="c5">
+        <div class="a1"></div>
+        <div class="a2"></div>
+        <div class="a3"></div>
+    </div>
+
+    <h2>space around</h2>
+    <div class="c6">
+        <div class="a1"></div>
+        <div class="a2"></div>
+        <div class="a3"></div>
+    </div>
+
+    <h2>space between</h2>
+    <div class="c7">
+        <div class="a1"></div>
+        <div class="a2"></div>
+        <div class="a3"></div>
+    </div>
+
+    <h2>space evenly</h2>
+    <div class="c8">
+        <div class="a1"></div>
+        <div class="a2"></div>
+        <div class="a3"></div>
+    </div>
+
+    <h2>q4.differemce between relative and absolute positioning.?</h2>
+    <h2>ans.for moving the element from its actual position ,we use relative positioning and in absolute position an element moves according to its parent element and if there is no parent then body tag is considered as parent element and absolute positioning  is also used for overlapping of the elements.</h2>
+
+    <h2>relative position</h2>
+    <div class="a3" style="position: relative;
+    left: 200px;">left 200px</div>
+
+<h2>in position absolute an element moves according to its parent element</h2>
+    <div class="c9">
+        <div class="a3 e">right 0px
+        </div>
+    </div>
+
+    <h2>overlapping of elements</h2>
+    <div class="c9">
+<div class="a1 b"></div>
+<div class="a2 c"></div>
+<div class="a3 d"></div>
+    </div>
+
+<h2>q5.what is the z-index in css ?</h2>
+<h2>ans. to control overlapping of the elements that which element will overlap on which one,we simply use z index property.</h2>
+<div class="c9">
+    <div class="a1 f"></div>
+    <div class="a2 g"></div>
+    <div class="a3 h"></div>
+</div>
+
+<h2>q6.what is the difference between padding and margin ?</h2>
+<h2>ans.space around the element is known as margin and the space between content and the border is known as padding.
+</h2>
+
+<h2>padding</h2>
+<div class="pad">padding</div>
+
+<h2>margin</h2>
+<div class="pad" style="margin-left: 100px;">margin left
+</div>
+</body>
+</html>

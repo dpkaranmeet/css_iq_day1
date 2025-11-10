@@ -1,0 +1,101 @@
+.c1{
+    display: flex;
+    flex-direction: row;
+}
+
+.a1{
+    width: 100px;
+    height: 100px;
+    background-color: red;
+}
+
+.a2{
+    width: 100px;
+    height: 100px;
+    background-color: blueviolet;
+}
+
+.a3{
+    width: 100px;
+    height: 100px;
+    background-color: yellowgreen;
+}
+
+.c2{
+    display: flex;
+    flex-direction: column;
+}
+
+.c3{
+    display: flex;
+    justify-content: start;
+}
+
+.c4{
+    display: flex;
+    justify-content: end;
+}
+
+.c5{
+    display: flex;
+    justify-content: center;
+}
+
+.c6{
+    display: flex;
+    justify-content: space-around;
+}
+
+.c7{
+    display: flex;
+    justify-content: space-between;
+}
+
+.c8{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.c9{
+    width: 300px;
+    height: 300px;
+    border: 6px solid red;
+    position: relative;
+}
+
+.b,.c,.d,.e,.f,.g,.h{
+    position: absolute;
+}
+
+.c{
+    left: 20px;
+}
+
+.b{
+    left: 40px;
+}
+
+.e{
+    right: 0px;
+}
+
+.h{
+    z-index: 1;
+left: 40px;
+}
+
+.g{
+    z-index: 2;
+    left: 20px;
+}
+
+.f{
+    z-index: 3;
+}
+
+.pad{
+    padding: 30px;
+    width: 100px;
+    height: 100px;
+    background-color: yellowgreen;
+}
